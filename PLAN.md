@@ -21,12 +21,12 @@
 
 Counted by file name, from the two downloads themselves. A file that is there may still not work: that is what the tests are for.
 
-## To decide (the owner)
+## Decided, and still open
 
-1. **One program or two?** Suggested: the Library stays the front door and gets a Tools list and the AI port, so there is one `Vibecode3D.exe`.
-2. **Comfy Games:** in this installer, or a download of its own? The rule of 18 Nov keeps it out of the Library; the zip has it.
-3. **The zip:** goes on beside the installer, or the installer replaces it?
-4. **uDead Hiding Test:** a test, not a game. In or out?
+1. **One program: the Library** (owner, 28 Dec). It gets a Tools list and the AI port, so there is one `Vibecode3D.exe`, and it looks like an update.
+2. **Comfy Games goes in, for now** (owner, 28 Dec). Later it gets an installer of its own, ComfyGames-Setup, with its ComfyUI parts; before that, the games are reviewed for more ComfyUI versions.
+3. Open: **the zip** goes on beside the installer, or the installer replaces it?
+4. Open: **uDead Hiding Test** a test, not a game. In or out?
 
 ## Steps
 
