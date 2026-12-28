@@ -34,6 +34,12 @@ Counted by file name, from the two downloads themselves. A file that is there ma
 1. This project, on GitHub, with a post. *(28 Dec)*
 2. The table above, checked and decided.
 3. Put in what is missing: the AI port first, then the tools and the guides. The port stays off until the player turns it on, with the words the zip uses.
+   - *28 Dec:* the AI port, the user's own games in the list and the writing guide are in (branch, tried in a real program).
+   - The tools: their files go into `Vibecode3D Common`, which already has the shape of the projects folder, so they find each other as in the zip.
+     Menu Screen Maker looks for the games in `LIB_GAMES` and starts its own folder beside itself: it must learn the installed folders, and
+     save in Documents where the program's folder is locked. BitEditor: its maps, packs and fonts likewise. Energy Editor, Face Studio and
+     Comfy Games save in Documents already.
+   - The Library starts a tool as a second copy of itself, only from the list in `browser_tools.txt`.
 4. Get everything fresh from GitHub, build with a new number, run `windows/test_setup.py` and play every title and tool from that very file.
 5. The owner tries it on the laptop.
 6. Only then the public pages, the register line and a post.
