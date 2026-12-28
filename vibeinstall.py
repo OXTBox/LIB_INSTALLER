@@ -164,7 +164,9 @@ TOOLS = {"Simple_Test1", "Ig3dEditor", "Face", "uDead_CullTest"}
 #  release blocker for a public build)
 COMMON_LIBS = [("LIB_BIT", "main", "livecode"), ("LIB_BIT", "main", "editor/maps/amazing_couple_mazes"), ("LIB_MAP", "main", "livecode"),
                ("LIB_MOCAP", "main", "library"), ("LIB_MOCAP", "main", "livecode"),
-               ("LIB_GENERICA", "main", "sets"), ("LIB_MCP", "main", "assets")]
+               ("LIB_GENERICA", "main", "sets"), ("LIB_MCP", "main", "assets"),
+               ("LIB_MCP", "main", "livecode"), ("LIB_MCP", "main", "python"),      # the AI port, and the MCP server for AI programs
+               ("Vibecode3D", "main", "LiveCode_Claude_Kit/kit/docs")]              # how a game is written
 DATA_DIRS = {"Antack": ["Antack"], "BatDuel": ["BatDuel"], "RockField": ["RockField"],
              "CityShield": ["CityShield"], "CrossTraffic": ["CrossTraffic"], "DeepDive": ["DeepDive"], "LongWorm": ["LongWorm"], "SkyRaiders": ["SkyRaiders"],
              "SoftLanding": ["SoftLanding"], "StackDown": ["StackDown"], "VineRun": ["VineRun"], "WallBreaker": ["WallBreaker"],
@@ -179,7 +181,8 @@ BETAS = {"DeadDays", "GridSprint", "InterceptorRun", "PhotonBall"}
 BETA_BRANCHES = {}                  # PhotonBall is on main (27 Dec: the row still took the older branch copy)
 # held back from shipping (still in catalog.tsv, never installed). Ig3dEditor: owner, 16 Nov:
 # it ships as the standalone edition (LIB_EDITOR main; the earlier one is tag edition/known-works)
-HOLD = {"Ig3dEditor"}
+# uDead_CullTest: owner, 28 Dec 2026: our own test, out of the installer
+HOLD = {"Ig3dEditor", "uDead_CullTest"}
 # listed after every other title in the Library (game.txt "listed last"): p1-26, 23 Nov
 LAST = {"DotMaze"}
 # titles whose home moved out of LIB_GAMES (owner, 16 Nov): key -> (repo, ref, folder of the script)
@@ -344,7 +347,8 @@ ENGINE_FILES = [
 # the libraries the game player finds beside the game (Player.FindLib looks in Vibecode3D Common too, 29 Nov
 # 2026): the loading screen, the pause screen + ... > Options (LIB_SCREENS), the saved options (LIB_CONFIG).
 # From the working copies, as the engine files: Vibecode3D Common/<LIB>/<path>
-PLAYER_LIBS = ["LIB_LOADING_SCREEN/livecode/lib_loading.livecodescript",
+PLAYER_LIBS = ["LIB_PUBLIC/launcher/FOR_AI.md",      # what an AI reads first (the Library's AI port)
+               "LIB_LOADING_SCREEN/livecode/lib_loading.livecodescript",
                "LIB_SCREENS/default/lib_screens.livecodescript",
                "LIB_SCREENS/default/script_errors.txt",          # s1-14: a menu script's mistakes in words
                "LIB_SCREENS/Data/GUI/Menus/default_pause.txt",   # s1-16: the pause screen is a menu file

@@ -14,6 +14,7 @@
 | Comfy games in the list | 36 | 1 |
 | Other games and tests | 66 | 66 |
 | of these, only here | GameList, VectorGrid, VectorMap | Genetic Anomaly, Simple Test 1, uDead Hiding Test |
+| **Games kept with "Save game as..."** in the list | yes | **missing** |
 | **How to write a game** (the kit's guides) | yes | **missing** |
 | Editing examples E01 and on, with their maps | yes | **missing** |
 | Entity and sound editors inside a game | yes | yes |
@@ -21,12 +22,12 @@
 
 Counted by file name, from the two downloads themselves. A file that is there may still not work: that is what the tests are for.
 
-## Decided, and still open
+## Decided
 
 1. **One program: the Library** (owner, 28 Dec). It gets a Tools list and the AI port, so there is one `Vibecode3D.exe`, and it looks like an update.
 2. **Comfy Games goes in, for now** (owner, 28 Dec). Later it gets an installer of its own, ComfyGames-Setup, with its ComfyUI parts; before that, the games are reviewed for more ComfyUI versions.
-3. Open: **the zip** goes on beside the installer, or the installer replaces it?
-4. Open: **uDead Hiding Test** a test, not a game. In or out?
+3. **The zip stays** beside the installer, for people who do not want to install (owner, 28 Dec).
+4. **uDead Hiding Test is out** of the installer (owner, 28 Dec).
 
 ## Steps
 

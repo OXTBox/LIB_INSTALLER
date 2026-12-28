@@ -11,10 +11,21 @@ install into a folder of your own instead, such as C:\Games\Vibecode3D, if you w
 A file you changed is kept when you update (as <name>.yours) and when you uninstall.
 The language is xTalk, from the HyperCard family.
 
+YOUR OWN GAMES
+"Save game as..." in a game, and games you or an AI write, are in Documents\Vibecode3D\Data\Games, a folder each. The list marks them (yours).
+How to write one: vibeapps\common\Vibecode3D Common\Vibecode3D\LiveCode_Claude_Kit\kit\docs\game-cards.md
+
+LET AN AI WORK HERE (off until you turn it on)
+The AI port button is at the top right. Turned on, an AI on your computer can write a game, start it, look at it and read its errors.
+While it is on, a program that has the password can run any script with your rights: read, change and delete files. So turn it off when
+you are done. Left on, it is on again the next time you open Vibecode3D. The password is a small file in C:\LIB_MCP, a folder the port
+makes on your PC; it stays when you uninstall. The first time, Windows may ask whether to allow network access. The AI port is only for
+programs on your own computer, so you can say no (Cancel). The question can hide behind other windows: if a game seems stuck, look there.
+
 GOOD TO KNOW
 Press F2 in a game to write a note about it; the note is kept in Documents\Data\Games.
 Saves and settings are in Documents\My Games\Vibecode3D. Uninstall leaves them alone.
-A game from outside this folder can do whatever a program can. Vibecode3D asks before it plays one.
+A game can do whatever a program can. Vibecode3D asks before it plays one that is neither here nor among your own games.
 What changed: CHANGES.txt. Exactly which sources this was made from: BUILT_FROM.txt.
 Everything, as we work on it:  https://github.com/OXTBox
 
