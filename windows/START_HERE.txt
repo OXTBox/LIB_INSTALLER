@@ -11,6 +11,12 @@ install into a folder of your own instead, such as C:\Games\Vibecode3D, if you w
 A file you changed is kept when you update (as <name>.yours) and when you uninstall.
 The language is xTalk, from the HyperCard family.
 
+TOOLS (in the list, marked (tool); the filter "Tools" shows only them)
+Menu Screen Maker: a game's menu from a list you type.   BitEditor: maps on a grid, seen as 3D levels.   Energy Editor: powers.
+Face Studio: faces.   Comfy Games: games made from a recipe; "Make a new one" needs Python 3 on your computer.
+What you make is saved in Documents: menus in Vibecode3D\Data\Games\MyGame\Screens, maps and fonts in Data\Grids\BitEditor,
+powers in Data\Emitters, new Comfy games in Data\Games\ComfyGames.
+
 YOUR OWN GAMES
 "Save game as..." in a game, and games you or an AI write, are in Documents\Vibecode3D\Data\Games, a folder each. The list marks them (yours).
 How to write one: vibeapps\common\Vibecode3D Common\Vibecode3D\LiveCode_Claude_Kit\kit\docs\game-cards.md

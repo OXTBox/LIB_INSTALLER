@@ -39,6 +39,11 @@ Counted by file name, from the two downloads themselves. A file that is there ma
      Menu Screen Maker looks for the games in `LIB_GAMES` and starts its own folder beside itself: it must learn the installed folders, and
      save in Documents where the program's folder is locked. BitEditor: its maps, packs and fonts likewise. Energy Editor, Face Studio and
      Comfy Games save in Documents already.
+   - *28 Dec, later:* done (branches), and tried in a real program: all five open from the Library, save in Documents, and leave the
+     program's folder as it was. Found on the way: "Make a new one" fails in every program built with OXT-Beyond, so in the zip 0.9.1 too
+     (its shell adds the outer quotes itself); fixed in LIB_COMFY.
+   - Left out: Vector Map and Vector Grid (they draw our own work history, which is not in the zip either: there they open empty), and
+     GameList (the Library is the games list here).
    - The Library starts a tool as a second copy of itself, only from the list in `browser_tools.txt`.
 4. Get everything fresh from GitHub, build with a new number, run `windows/test_setup.py` and play every title and tool from that very file.
 5. The owner tries it on the laptop.

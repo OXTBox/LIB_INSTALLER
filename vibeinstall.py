@@ -25,6 +25,7 @@ to the exe; portable.txt beside the exe keeps settings, cache and the Data folde
 Without it the profile is the drive root itself (V:\\AppData, V:\\Documents), as the owner set up.
 Nothing is written to the real Windows registry; what would be is in _simulated_registry.reg.
 """
+import importlib.util
 import argparse, csv, datetime, io, os, re, shutil, subprocess, sys, tarfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -430,6 +431,55 @@ def install_player_libs(redist, log, say=print):
         log.made(dst)
 
 
+# The tools of the Library's list (LIB_DEV/livecode/browser_tools.txt), with the guides and examples: out of git, by the zip
+# builder's own rules (LIB_PUBLIC/itch/make_itch.py: DROP, the owner's folder address swapped, the leak check).
+# VIBE_REF = branches to prefer, a comma between (a trial build, before a merge); else main.
+TOOL_KEEP = {"LIB_SCREENS": [""], "LIB_BIT": [""], "LIB_EMITTERS": [""], "LIB_FACE": [""], "LIB_COMFY": [""], "LIB_HELP": [""],
+             "LIB_POWERBAR": [""], "LIB_FONT": [""], "LIB_INPUT": [""], "LIB_THEME": [""], "LIB_GUI": ["livecode/", "LICENSE"],
+             "LIB_CONFIG": ["livecode/", "LICENSE"], "LIB_DATA": ["livecode/", "LICENSE", "README.md"], "LIB_GIF": ["tags/", "LICENSE"],
+             "LIB_ig3d": ["livecode/", "ENGINE_CONTRACT.md", "LICENSE"], "LIB_DEV": ["livecode/browser_tools.txt", "LICENSE"],
+             "LIB_EDITOR": ["examples/", "maps/", "LICENSE", "README.md"]}
+# plans and notes for ourselves, and the zip's Games list (the Library is that here)
+TOOL_DROP = re.compile(r"(^|/)([A-Z0-9_]*(PLAN|NEXT)[A-Z0-9_]*|NOTES)\.md$|^games/(GameList|GAMES_menu|Vibecode3D_Play_GameList)")
+
+
+def install_tools(redist, log, say=print):
+    spec = importlib.util.spec_from_file_location("make_itch", os.path.join(PROJECTS, "LIB_PUBLIC", "itch", "make_itch.py"))
+    itch = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(itch)
+    leaks, n = [], 0
+    ask = os.path.join(PROJECTS, "LIB_PUBLIC", "itch", "ask_dialog.livecodescript")      # the program is built without "ask"'s window
+    with open(ask, "rb") as f:
+        todo = [("ask_dialog.livecodescript", f.read())]
+    for repo, parts in TOOL_KEEP.items():
+        if not os.path.isdir(os.path.join(PROJECTS, repo)):
+            say(f"  (tools: no {repo} project)")
+            continue
+        for name, data in itch.files_of(repo, os.environ.get("VIBE_REF", ""), []):
+            if itch.DROP.search(name) or (TOOL_DROP.search(name) and not (repo == "LIB_COMFY" and name.startswith("games/"))) \
+                    or not any(name.startswith(x) for x in parts):
+                continue
+            # "games/" in LIB_SCREENS is the Games list; in LIB_COMFY it is the games
+            todo.append((f"{repo}/{name}", itch.clean(data, name.endswith((".livecode", ".oxtstack", ".rev")))))
+    for rel, data in todo:
+        dst = os.path.join(redist, rel)
+        if os.path.exists(dst) and m_logged(log, dst):       # a player library has it already
+            continue
+        leaks += [f"{rel}: {data[max(0, x.start() - 30):x.end() + 30]}" for x in itch.LEAK.finditer(data)]
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        with open(dst, "wb") as f:
+            f.write(data)
+        log.made(dst)
+        n += 1
+    if leaks:
+        sys.exit("STOP: these still name the owner's PC:\n" + "\n".join(leaks[:40]))
+    say(f"  tools: {n} files")
+
+
+def m_logged(log, path):
+    return log.m.win(path) in log.lines
+
+
 def install_engine_files(dest, log, say=print):
     os.makedirs(dest, exist_ok=True)
     for rel, name in ENGINE_FILES:
@@ -612,6 +662,7 @@ def install(m, games=None, with_engine=True, quiet=False, include_held=False):
     install_engine_files(os.path.join(redist, "Engine"), log, say)
     install_audio_files(os.path.join(redist, "Engine"), redist, log, say)
     install_player_libs(redist, log, say)
+    install_tools(redist, log, say)
     if with_engine and os.path.isdir(LAUNCHER_DIR):        # the exe and its Externals, beside Vibecode3D.exe
         for root, _dirs, files in os.walk(LAUNCHER_DIR):
             for fn in files:
