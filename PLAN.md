@@ -14,6 +14,7 @@
 | Comfy games in the list | 36 | 1 |
 | Other games and tests | 66 | 66 |
 | of these, only here | GameList, VectorGrid, VectorMap | Genetic Anomaly, Simple Test 1, uDead Hiding Test |
+| **Games kept with "Save game as..."** in the list | yes | **missing** |
 | **How to write a game** (the kit's guides) | yes | **missing** |
 | Editing examples E01 and on, with their maps | yes | **missing** |
 | Entity and sound editors inside a game | yes | yes |
@@ -21,18 +22,29 @@
 
 Counted by file name, from the two downloads themselves. A file that is there may still not work: that is what the tests are for.
 
-## Decided, and still open
+## Decided
 
 1. **One program: the Library** (owner, 28 Dec). It gets a Tools list and the AI port, so there is one `Vibecode3D.exe`, and it looks like an update.
 2. **Comfy Games goes in, for now** (owner, 28 Dec). Later it gets an installer of its own, ComfyGames-Setup, with its ComfyUI parts; before that, the games are reviewed for more ComfyUI versions.
-3. Open: **the zip** goes on beside the installer, or the installer replaces it?
-4. Open: **uDead Hiding Test** a test, not a game. In or out?
+3. **The zip stays** beside the installer, for people who do not want to install (owner, 28 Dec).
+4. **uDead Hiding Test is out** of the installer (owner, 28 Dec).
 
 ## Steps
 
 1. This project, on GitHub, with a post. *(28 Dec)*
 2. The table above, checked and decided.
 3. Put in what is missing: the AI port first, then the tools and the guides. The port stays off until the player turns it on, with the words the zip uses.
+   - *28 Dec:* the AI port, the user's own games in the list and the writing guide are in (branch, tried in a real program).
+   - The tools: their files go into `Vibecode3D Common`, which already has the shape of the projects folder, so they find each other as in the zip.
+     Menu Screen Maker looks for the games in `LIB_GAMES` and starts its own folder beside itself: it must learn the installed folders, and
+     save in Documents where the program's folder is locked. BitEditor: its maps, packs and fonts likewise. Energy Editor, Face Studio and
+     Comfy Games save in Documents already.
+   - *28 Dec, later:* done (branches), and tried in a real program: all five open from the Library, save in Documents, and leave the
+     program's folder as it was. Found on the way: "Make a new one" fails in every program built with OXT-Beyond, so in the zip 0.9.1 too
+     (its shell adds the outer quotes itself); fixed in LIB_COMFY.
+   - Left out: Vector Map and Vector Grid (they draw our own work history, which is not in the zip either: there they open empty), and
+     GameList (the Library is the games list here).
+   - The Library starts a tool as a second copy of itself, only from the list in `browser_tools.txt`.
 4. Get everything fresh from GitHub, build with a new number, run `windows/test_setup.py` and play every title and tool from that very file.
 5. The owner tries it on the laptop.
 6. Only then the public pages, the register line and a post.
