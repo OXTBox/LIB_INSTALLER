@@ -66,6 +66,9 @@ ck("66 titles", len(list(to.glob("vibeapps/common/*/game.txt"))) - 1, 66)
 C = to / "vibeapps/common/Vibecode3D Common"
 tools = [x.split("\t")[1] for x in (C / "LIB_DEV/livecode/browser_tools.txt").read_text(encoding="utf-8").splitlines() if x and x[0] != "#"]
 ck("the five tools", [len(tools)] + [x for x in tools if not (C / x).is_file()], [5])
+for f, word in (("LIB_SCREENS/menu_maker/Menu_Screen_Maker.livecode", b"Mk.Installed"), ("LIB_BIT/editor/BitEditor.livecode", b"Ed.OwnFolder"),
+                ("LIB_COMFY/Player/comfy_games.livecodescript", b'"@" before tCmd')):
+    ck("knows an installed copy: " + f, word in (C / f).read_bytes())
 ck("the Comfy games", len(list(C.glob("LIB_COMFY/games/*.livecodescript"))), 35)
 ck("the log names every file", {x.split("\t")[0].replace("\\", "/") for x in (to / "uninstall.log").read_text(encoding="utf-8").splitlines() if x[0] != "#"} == first)
 ck("Start Menu and Desktop", sorted(f.name for f in [*start.iterdir(), *desk.iterdir()]), ["Uninstall Vibecode3D.lnk", "Vibecode3D.lnk", "Vibecode3D.lnk"])
