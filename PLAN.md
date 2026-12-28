@@ -1,0 +1,38 @@
+# Plan: the next Vibecode3D-Setup
+
+28 Dec 2026. Setup 0.9.2 was a trial: it installs and plays on a second PC with Windows 11, and it is not public. It holds less than our zip on itch.io, Vibecode3D 0.9.1. Nothing public is made or changed until the two are compared and the owner has decided.
+
+## What the two hold
+
+| | Zip 0.9.1 | Setup 0.9.2 (trial) |
+|---|---|---|
+| Installing | unzip it anywhere | installer, uninstaller, Start menu |
+| `Vibecode3D.exe` is | the Game Browser | the Vibecode3D Library: **another program under the same name** |
+| **The AI port** (LIB_MCP) | yes, off until turned on | **missing**; only the face pictures are there |
+| **Tools:** Menu Screen Maker, BitEditor, Energy Editor, Face Studio | yes | **missing** |
+| **Comfy Games** (the app and "Make a new one") | yes | **missing** |
+| Comfy games in the list | 36 | 1 |
+| Other games and tests | 66 | 66 |
+| of these, only here | GameList, VectorGrid, VectorMap | Genetic Anomaly, Simple Test 1, uDead Hiding Test |
+| **How to write a game** (the kit's guides) | yes | **missing** |
+| Editing examples E01 and on, with their maps | yes | **missing** |
+| Entity and sound editors inside a game | yes | yes |
+| xtsfx, the sound maker | **missing** | yes |
+
+Counted by file name, from the two downloads themselves. A file that is there may still not work: that is what the tests are for.
+
+## To decide (the owner)
+
+1. **One program or two?** Suggested: the Library stays the front door and gets a Tools list and the AI port, so there is one `Vibecode3D.exe`.
+2. **Comfy Games:** in this installer, or a download of its own? The rule of 18 Nov keeps it out of the Library; the zip has it.
+3. **The zip:** goes on beside the installer, or the installer replaces it?
+4. **uDead Hiding Test:** a test, not a game. In or out?
+
+## Steps
+
+1. This project, on GitHub, with a post. *(28 Dec)*
+2. The table above, checked and decided.
+3. Put in what is missing: the AI port first, then the tools and the guides. The port stays off until the player turns it on, with the words the zip uses.
+4. Get everything fresh from GitHub, build with a new number, run `windows/test_setup.py` and play every title and tool from that very file.
+5. The owner tries it on the laptop.
+6. Only then the public pages, the register line and a post.
