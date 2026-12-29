@@ -433,8 +433,10 @@ def install_player_libs(redist, log, say=print):
 
 # The tools of the Library's list (LIB_DEV/livecode/browser_tools.txt), with the guides and examples: out of git, by the zip
 # builder's own rules (LIB_PUBLIC/itch/make_itch.py: DROP, the owner's folder address swapped, the leak check).
+# Comfy Games is not here (owner, 28 Dec 2026): three genres of its "Make a new one" need LIB_GAMES, which is not here; it gets an installer of its own.
+# Its line in browser_tools.txt can stay: the Library lists only the tools whose file is there.
 # VIBE_REF = branches to prefer, a comma between (a trial build, before a merge); else main.
-TOOL_KEEP = {"LIB_SCREENS": [""], "LIB_BIT": [""], "LIB_EMITTERS": [""], "LIB_FACE": [""], "LIB_COMFY": [""], "LIB_HELP": [""],
+TOOL_KEEP = {"LIB_SCREENS": [""], "LIB_BIT": [""], "LIB_EMITTERS": [""], "LIB_FACE": [""], "LIB_HELP": [""],
              "LIB_POWERBAR": [""], "LIB_FONT": [""], "LIB_INPUT": [""], "LIB_THEME": [""], "LIB_GUI": ["livecode/", "LICENSE"],
              "LIB_CONFIG": ["livecode/", "LICENSE"], "LIB_DATA": ["livecode/", "LICENSE", "README.md"], "LIB_GIF": ["tags/", "LICENSE"],
              "LIB_ig3d": ["livecode/", "ENGINE_CONTRACT.md", "LICENSE"], "LIB_DEV": ["livecode/browser_tools.txt", "LICENSE"],
@@ -456,10 +458,9 @@ def install_tools(redist, log, say=print):
             say(f"  (tools: no {repo} project)")
             continue
         for name, data in itch.files_of(repo, os.environ.get("VIBE_REF", ""), []):
-            if itch.DROP.search(name) or (TOOL_DROP.search(name) and not (repo == "LIB_COMFY" and name.startswith("games/"))) \
+            if itch.DROP.search(name) or TOOL_DROP.search(name) \
                     or not any(name.startswith(x) for x in parts):
                 continue
-            # "games/" in LIB_SCREENS is the Games list; in LIB_COMFY it is the games
             todo.append((f"{repo}/{name}", itch.clean(data, name.endswith((".livecode", ".oxtstack", ".rev")))))
     for rel, data in todo:
         dst = os.path.join(redist, rel)
