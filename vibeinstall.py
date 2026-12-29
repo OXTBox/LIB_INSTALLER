@@ -651,6 +651,8 @@ def install(m, games=None, with_engine=True, quiet=False, include_held=False):
             say(f"  (Common: no {repo} project)")
             continue
         try:
+            there = git("branch", "--format=%(refname:short)", cwd=os.path.join(PROJECTS, repo)).split()
+            ref = next((r for r in os.environ.get("VIBE_REF", "").split(",") if r in there), ref)      # a trial build
             extract(ref, sub, os.path.join(redist, repo, sub), log, repo=os.path.join(PROJECTS, repo))
         except subprocess.CalledProcessError:
             say(f"  (Common: no {repo}/{sub} on {ref})")
