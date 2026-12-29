@@ -26,7 +26,7 @@ LET AN AI WORK HERE (off until you turn it on)
 The AI port button is at the top right. Turned on, an AI on your computer can write a game, start it, look at it and read its errors.
 That AI must be able to run commands (such as Claude Code), or to use tools (LM Studio: the button Copy for LM Studio; needs Python 3).
 A plain chat cannot use it. While it is on, a program that has the password can run any script with your rights: read, change and delete files. So turn it off when
-you are done. Left on, it is on again the next time you open Vibecode3D. The password is a small file in C:\LIB_MCP, a folder the port
+you are done. Left on, it is on again the next time you open Vibecode3D; after an update or a new install it is off. The password is a small file in C:\LIB_MCP, a folder the port
 makes on your PC; it stays when you uninstall. The first time, Windows may ask whether to allow network access. The AI port is only for
 programs on your own computer, so you can say no (Cancel). The question can hide behind other windows: if a game seems stuck, look there.
 
