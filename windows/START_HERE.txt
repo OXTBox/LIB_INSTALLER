@@ -13,7 +13,8 @@ The language is xTalk, from the HyperCard family.
 
 TOOLS (in the list, marked (tool); the filter "Tools" shows only them)
 Menu Screen Maker: a game's menu from a list you type.   BitEditor: maps on a grid, seen as 3D levels.   Energy Editor: powers.
-Face Studio: faces.
+Face Studio: faces.   Audit: facts about your computer and the program's logs in one text file, for when something goes wrong.
+Audit sends nothing: you save the file, read it, and give it to us if you like.
 What you make is saved in Documents: menus in Vibecode3D\Data\Games\MyGame\Screens, maps and fonts in Data\Grids\BitEditor,
 powers in Data\Emitters.
 

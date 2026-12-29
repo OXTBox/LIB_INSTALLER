@@ -439,7 +439,7 @@ def install_player_libs(redist, log, say=print):
 TOOL_KEEP = {"LIB_SCREENS": [""], "LIB_BIT": [""], "LIB_EMITTERS": [""], "LIB_FACE": [""], "LIB_HELP": [""],
              "LIB_POWERBAR": [""], "LIB_FONT": [""], "LIB_INPUT": [""], "LIB_THEME": [""], "LIB_GUI": ["livecode/", "LICENSE"],
              "LIB_CONFIG": ["livecode/", "LICENSE"], "LIB_DATA": ["livecode/", "LICENSE", "README.md"], "LIB_GIF": ["tags/", "LICENSE"],
-             "LIB_ig3d": ["livecode/", "ENGINE_CONTRACT.md", "LICENSE"], "LIB_DEV": ["livecode/browser_tools.txt", "LICENSE"],
+             "LIB_ig3d": ["livecode/", "ENGINE_CONTRACT.md", "LICENSE"], "LIB_DEV": ["livecode/browser_tools.txt", "Audit/", "LICENSE"],
              "LIB_EDITOR": ["examples/", "maps/", "LICENSE", "README.md"]}
 # plans and notes for ourselves, and the zip's Games list (the Library is that here)
 TOOL_DROP = re.compile(r"(^|/)([A-Z0-9_]*(PLAN|NEXT)[A-Z0-9_]*|NOTES)\.md$|^games/(GameList|GAMES_menu|Vibecode3D_Play_GameList)")

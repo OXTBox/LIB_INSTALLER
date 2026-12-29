@@ -42,7 +42,7 @@ Counted by file name, from the two downloads themselves. A file that is there ma
    - *28 Dec, later:* done (branches), and tried in a real program: all five open from the Library, save in Documents, and leave the
      program's folder as it was. Found on the way: "Make a new one" fails in every program built with OXT-Beyond, so in the zip 0.9.1 too
      (its shell adds the outer quotes itself); fixed in LIB_COMFY.
-   - *28 Dec, after the laptop:* Comfy Games is out again, so four tools. Comfy Pong 1 stays: a finished game among the titles, it needs no Python.
+   - *28 Dec, after the laptop:* Comfy Games is out again, so four tools (29 Dec: five, with Audit). Comfy Pong 1 stays: a finished game among the titles, it needs no Python.
    - Left out: Vector Map and Vector Grid (they draw our own work history, which is not in the zip either: there they open empty), and
      GameList (the Library is the games list here).
    - The Library starts a tool as a second copy of itself, only from the list in `browser_tools.txt`.
