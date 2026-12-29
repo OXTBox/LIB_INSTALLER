@@ -433,7 +433,7 @@ def install_player_libs(redist, log, say=print):
 
 # The tools of the Library's list (LIB_DEV/livecode/browser_tools.txt), with the guides and examples: out of git, by the zip
 # builder's own rules (LIB_PUBLIC/itch/make_itch.py: DROP, the owner's folder address swapped, the leak check).
-# Comfy Games is not here (owner, 28 Dec 2026): its "Make a new one" failed on a real PC; it gets an installer of its own.
+# Comfy Games is not here (owner, 28 Dec 2026): three genres of its "Make a new one" need LIB_GAMES, which is not here; it gets an installer of its own.
 # Its line in browser_tools.txt can stay: the Library lists only the tools whose file is there.
 # VIBE_REF = branches to prefer, a comma between (a trial build, before a merge); else main.
 TOOL_KEEP = {"LIB_SCREENS": [""], "LIB_BIT": [""], "LIB_EMITTERS": [""], "LIB_FACE": [""], "LIB_HELP": [""],
