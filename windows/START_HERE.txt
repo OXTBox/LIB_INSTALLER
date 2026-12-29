@@ -13,9 +13,9 @@ The language is xTalk, from the HyperCard family.
 
 TOOLS (in the list, marked (tool); the filter "Tools" shows only them)
 Menu Screen Maker: a game's menu from a list you type.   BitEditor: maps on a grid, seen as 3D levels.   Energy Editor: powers.
-Face Studio: faces.   Comfy Games: games made from a recipe; "Make a new one" needs Python 3 on your computer.
+Face Studio: faces.
 What you make is saved in Documents: menus in Vibecode3D\Data\Games\MyGame\Screens, maps and fonts in Data\Grids\BitEditor,
-powers in Data\Emitters, new Comfy games in Data\Games\ComfyGames.
+powers in Data\Emitters.
 
 YOUR OWN GAMES
 "Save game as..." in a game, and games you or an AI write, are in Documents\Vibecode3D\Data\Games, a folder each. The list marks them (yours).

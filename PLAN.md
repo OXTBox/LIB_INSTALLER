@@ -25,7 +25,7 @@ Counted by file name, from the two downloads themselves. A file that is there ma
 ## Decided
 
 1. **One program: the Library** (owner, 28 Dec). It gets a Tools list and the AI port, so there is one `Vibecode3D.exe`, and it looks like an update.
-2. **Comfy Games goes in, for now** (owner, 28 Dec). Later it gets an installer of its own, ComfyGames-Setup, with its ComfyUI parts; before that, the games are reviewed for more ComfyUI versions.
+2. **Comfy Games is out** (owner, 28 Dec, after trying Setup 0.9.3 on a Windows 11 laptop: "Make a new one" could not make a game there). It was in 0.9.3 only. Later it gets an installer of its own, ComfyGames-Setup, with its ComfyUI parts; before that, the games are reviewed for more ComfyUI versions.
 3. **The zip stays** beside the installer, for people who do not want to install (owner, 28 Dec).
 4. **uDead Hiding Test is out** of the installer (owner, 28 Dec).
 
@@ -42,6 +42,7 @@ Counted by file name, from the two downloads themselves. A file that is there ma
    - *28 Dec, later:* done (branches), and tried in a real program: all five open from the Library, save in Documents, and leave the
      program's folder as it was. Found on the way: "Make a new one" fails in every program built with OXT-Beyond, so in the zip 0.9.1 too
      (its shell adds the outer quotes itself); fixed in LIB_COMFY.
+   - *28 Dec, after the laptop:* Comfy Games is out again, so four tools. Comfy Pong 1 stays: a finished game among the titles, it needs no Python.
    - Left out: Vector Map and Vector Grid (they draw our own work history, which is not in the zip either: there they open empty), and
      GameList (the Library is the games list here).
    - The Library starts a tool as a second copy of itself, only from the list in `browser_tools.txt`.
