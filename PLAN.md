@@ -26,7 +26,7 @@ Counted by file name, from the two downloads themselves. A file that is there ma
 
 1. **One program: the Library** (owner, 28 Dec). It gets a Tools list and the AI port, so there is one `Vibecode3D.exe`, and it looks like an update.
 2. **Comfy Games is out** (owner, 28 Dec, after trying Setup 0.9.3 on a Windows 11 laptop: "Make a new one" failed; three of its ten genres look for games the installer puts elsewhere, ticket 0116). It was in 0.9.3 only. Later it gets an installer of its own, ComfyGames-Setup, with its ComfyUI parts; before that, the games are reviewed for more ComfyUI versions.
-3. **The zip stays** beside the installer, for people who do not want to install (owner, 28 Dec).
+3. **The zip stays** beside the installer, for people who do not want to install (owner, 28 Dec). Since 0.9.4 it opens the Library too: `make_setup.py` makes both from the same files (owner, 29 Dec).
 4. **uDead Hiding Test is out** of the installer (owner, 28 Dec).
 
 ## Steps
