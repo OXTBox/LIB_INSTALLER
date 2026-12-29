@@ -1,10 +1,10 @@
 Vibecode3D @VERSION@ (early access): games you can open up
 
 PLAY
-[SETUP] Start Vibecode3D from the Start Menu, pick a title, press PLAY (or Return, or double-click it). The keys are beside each game.
+[SETUP] Start Vibecode3D from the Start Menu, pick a title, press PLAY (or Return, or double-click it). Most games show their keys beside the list.
 [ZIP] 1. Unzip everything first: right-click the zip, Extract All, then open the new folder.
 [ZIP] 2. Double-click Vibecode3D.exe. Windows may warn you, because the program is not signed: More info, then Run anyway.
-[ZIP] 3. Pick a title, press PLAY (or Return, or double-click it). The keys are beside each game.
+[ZIP] 3. Pick a title, press PLAY (or Return, or double-click it). Most games show their keys beside the list.
 Escape pauses. The ... at the top right of a game has its options and Quit.
 
 LOOK INSIDE
