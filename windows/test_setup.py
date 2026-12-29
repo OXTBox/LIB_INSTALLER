@@ -67,7 +67,7 @@ C = to / "vibeapps/common/Vibecode3D Common"
 tools = [x.split("\t")[1] for x in (C / "LIB_DEV/livecode/browser_tools.txt").read_text(encoding="utf-8").splitlines() if x and x[0] != "#"]
 ck("every tool but Comfy Games", [x for x in tools if not (C / x).is_file()], ["LIB_COMFY/Player/ComfyGames.livecode"])
 ck("  five tools", len(tools) - 1, 5)
-ck("Audit has its eight scripts, and no test of ours", (len(list((C / "LIB_DEV/Audit/properties").glob("*.txt"))), (C / "LIB_DEV/tests").exists()), (8, False))
+ck("Audit has its nine scripts, and no test of ours", (len(list((C / "LIB_DEV/Audit/properties").glob("*.txt"))), (C / "LIB_DEV/tests").exists()), (9, False))
 for f, word in (("LIB_SCREENS/menu_maker/Menu_Screen_Maker.livecode", b"Mk.Installed"), ("LIB_BIT/editor/BitEditor.livecode", b"Ed.OwnFolder")):
     ck("knows an installed copy: " + f, word in (C / f).read_bytes())
 ck("nothing of Comfy Games", (C / "LIB_COMFY").exists(), False)
