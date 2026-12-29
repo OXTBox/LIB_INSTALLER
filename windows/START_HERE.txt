@@ -1,14 +1,18 @@
 Vibecode3D @VERSION@ (early access): games you can open up
 
 PLAY
-Start Vibecode3D from the Start Menu, pick a title, press PLAY. The keys are beside each game.
+[SETUP] Start Vibecode3D from the Start Menu, pick a title, press PLAY (or Return, or double-click it). Most games show their keys beside the list.
+[ZIP] 1. Unzip everything first: right-click the zip, Extract All, then open the new folder.
+[ZIP] 2. Double-click Vibecode3D.exe. Windows may warn you, because the program is not signed: More info, then Run anyway.
+[ZIP] 3. Pick a title, press PLAY (or Return, or double-click it). Most games show their keys beside the list.
 Escape pauses. The ... at the top right of a game has its options and Quit.
 
 LOOK INSIDE
 Every game is one text file:   vibeapps\common\<Game>\Vibecode3D_Play_<Game>.livecodescript
-Open one in Notepad, change something, save it, play it again. In Program Files, Windows wants administrator rights for that:
-install into a folder of your own instead, such as C:\Games\Vibecode3D, if you want to change things.
-A file you changed is kept when you update (as <name>.yours) and when you uninstall.
+Open one in Notepad, change something, save it, play it again.
+[SETUP] In Program Files, Windows wants administrator rights for that:
+[SETUP] install into a folder of your own instead, such as C:\Games\Vibecode3D, if you want to change things.
+[SETUP] A file you changed is kept when you update (as <name>.yours) and when you uninstall.
 The language is xTalk, from the HyperCard family.
 
 TOOLS (in the list, marked (tool); the filter "Tools" shows only them)
@@ -27,12 +31,14 @@ The AI port button is at the top right. Turned on, an AI on your computer can wr
 That AI must be able to run commands (such as Claude Code), or to use tools (LM Studio: the button Copy for LM Studio; needs Python 3).
 A plain chat cannot use it. While it is on, a program that has the password can run any script with your rights: read, change and delete files. So turn it off when
 you are done. Left on, it is on again the next time you open Vibecode3D; after an update or a new install it is off. The password is a small file in C:\LIB_MCP, a folder the port
-makes on your PC; it stays when you uninstall. The first time, Windows may ask whether to allow network access. The AI port is only for
+makes on your PC; it stays when you remove Vibecode3D. The first time, Windows may ask whether to allow network access. The AI port is only for
 programs on your own computer, so you can say no (Cancel). The question can hide behind other windows: if a game seems stuck, look there.
 
 GOOD TO KNOW
 Press F2 in a game to write a note about it; the note is kept in Documents\Data\Games.
-Saves and settings are in Documents\My Games\Vibecode3D. Uninstall leaves them alone.
+Saves and settings are in Documents\My Games\Vibecode3D. They stay when you remove Vibecode3D.
+[ZIP] Nothing is installed. To remove Vibecode3D, delete this folder.
+[ZIP] A newer version: unzip it in a new folder beside this one. Games you changed in this folder stay here.
 A game can do whatever a program can. Vibecode3D asks before it plays one that is neither here nor among your own games.
 What changed: CHANGES.txt. Exactly which sources this was made from: BUILT_FROM.txt.
 Everything, as we work on it:  https://github.com/OXTBox
